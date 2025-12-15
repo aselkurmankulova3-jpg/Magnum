@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Magnum Cash & Carry – Сбор пластика</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Magnum Cash & Carry</h1>
+    <p>Экологиялық жауапкершілік – пластикті бірге жинайық</p>
+</header>
+
+<section>
+    <h2>Жоба туралы</h2>
+    <p>
+        Magnum Cash & Carry пластик қалдықтарын бөлек жинау арқылы
+        қоршаған ортаны қорғауға үлес қосады.
+        Біздің мақсат – пластиктің қайта өңделуін арттыру.
+    </p>
+</section>
+
+<section>
+    <h2>Қандай пластик қабылданады</h2>
+    <ul>
+        <li>PET бөтелкелер (1)</li>
+        <li>Пластик қақпақтар</li>
+        <li>Таза пластик контейнерлер</li>
+        <li>Пакеттер (таза күйде)</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Қабылдау нүктелері</h2>
+    <p>Magnum Cash & Carry дүкендері (Алматы, Астана және басқа қалалар)</p>
+</section>
+
+<section>
+    <h2>Пластик тапсыру</h2>
+    <button onclick="sendForm()">Пластик тапсыруға өтініш</button>
+    <p id="result"></p>
+</section>
+
+<footer>
+    <p>© 2025 Magnum Cash & Carry | Экологиялық жоба</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

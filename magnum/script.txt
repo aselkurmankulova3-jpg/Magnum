@@ -1,0 +1,4 @@
+function sendForm() {
+    document.getElementById("result").innerText =
+        "Өтініш қабылданды. Magnum менеджері сізбен хабарласады.";
+}
